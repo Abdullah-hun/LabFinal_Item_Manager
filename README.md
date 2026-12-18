@@ -37,3 +37,20 @@ The selected setting is the theme mode (`light` or `dark`). It is saved using `s
    ```bash
    flutter pub get
    flutter run
+
+   ## Screenshots
+
+### Products list
+![Products list](screenshots/list.png)
+
+### Product form
+![Product form](screenshots/form.png)
+
+### Product details
+![Product details](screenshots/detail.png)
+
+### Loading or error state
+![Loading or error state](screenshots/loading-or-error.png)
+
+### Empty state
+![Empty state](screenshots/empty.png)
